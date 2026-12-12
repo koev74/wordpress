@@ -1,0 +1,369 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Jolly Hat – Christmas Store Decor 1.9.6\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: jolly-hat-christmas-store-decor\n"
+
+#: includes/class-settings.php:399
+msgid ""
+"Add a site logo in Appearance → Customize → Site Identity to preview this "
+"decoration."
+msgstr ""
+"Προσθέστε λογότυπο από Εμφάνιση → Προσαρμογή → Ταυτότητα ιστοτόπου για "
+"προεπισκόπηση της διακόσμησης."
+
+#: includes/class-settings.php:362
+msgid "Appearance"
+msgstr "Εμφάνιση"
+
+#: includes/class-settings.php:143 includes/class-settings.php:443
+msgid "Banner text"
+msgstr "Κείμενο μηνύματος"
+
+#: includes/class-settings.php:345
+msgid "Changes appear here before saving."
+msgstr "Οι αλλαγές εμφανίζονται εδώ πριν από την αποθήκευση."
+
+#: includes/class-settings.php:395
+msgid "Changes are visible to visitors only after saving."
+msgstr "Οι επισκέπτες βλέπουν τις αλλαγές μόνο μετά την αποθήκευση."
+
+#: includes/class-settings.php:141 includes/class-settings.php:446
+msgid "Christmas lights"
+msgstr "Χριστουγεννιάτικα φωτάκια"
+
+#: includes/class-settings.php:81
+msgid "Classic Christmas"
+msgstr "Κλασικά Χριστούγεννα"
+
+#: includes/class-settings.php:145 includes/class-settings.php:448
+msgid "Countdown target date"
+msgstr "Ημερομηνία αντίστροφης μέτρησης"
+
+#: includes/class-settings.php:339
+msgid ""
+"Create a polished Christmas storefront in minutes, with performance and "
+"accessibility controls built in."
+msgstr ""
+"Δημιουργήστε ένα γιορτινό κατάστημα μέσα σε λίγα λεπτά, με επιλογές απόδοσης"
+" και προσβασιμότητας."
+
+#: includes/class-settings.php:391
+msgid "Current site logo"
+msgstr "Τρέχον λογότυπο ιστοτόπου"
+
+#: includes/class-settings.php:96
+msgid "Custom colors"
+msgstr "Προσαρμοσμένα χρώματα"
+
+#: woocommerce-christmas-site-decorator.php:28
+#: woocommerce-christmas-site-decorator.php:36
+msgid ""
+"Deactivate the previous Christmas Glow or Christmas Site Decorator plugin "
+"before activating Jolly Hat – Christmas Store Decor. Your settings will be "
+"preserved."
+msgstr ""
+"Απενεργοποιήστε το προηγούμενο Christmas Glow ή Christmas Site Decorator "
+"πριν ενεργοποιήσετε το Jolly Hat – Christmas Store Decor. Οι ρυθμίσεις σας "
+"θα διατηρηθούν."
+
+#: includes/class-settings.php:430
+msgid "Decoration angle (degrees)"
+msgstr "Γωνία διακόσμησης (μοίρες)"
+
+#: includes/class-settings.php:428
+msgid "Decoration opacity (%)"
+msgstr "Αδιαφάνεια διακόσμησης (%)"
+
+#: includes/class-settings.php:374
+msgid "Display rules"
+msgstr "Κανόνες εμφάνισης"
+
+#: includes/class-settings.php:86
+msgid "Elegant Gold"
+msgstr "Κομψό χρυσό"
+
+#: includes/class-settings.php:137 includes/class-settings.php:438
+msgid "Enable decorations"
+msgstr "Ενεργοποίηση διακόσμησης"
+
+#: includes/class-settings.php:270
+msgid "Enabled"
+msgstr "Ενεργό"
+
+#: includes/class-settings.php:151 includes/class-settings.php:450
+msgid "End date"
+msgstr "Ημερομηνία λήξης"
+
+#: includes/class-settings.php:146
+msgid "Exclude cart, checkout and My Account"
+msgstr "Εξαίρεση καλαθιού, ολοκλήρωσης αγοράς και λογαριασμού"
+
+#: includes/class-settings.php:283
+msgid "Fast"
+msgstr "Γρήγορη"
+
+#: includes/class-settings.php:76
+msgid "Festive Berry"
+msgstr "Γιορτινό μπορντό"
+
+#: includes/class-settings.php:295
+msgid "Festive wreath frame"
+msgstr "Γιορτινό στεφάνι"
+
+#: woocommerce-christmas-site-decorator.php:1
+msgid ""
+"Free, secure and lightweight Christmas decorations for WooCommerce "
+"storefronts by multisys."
+msgstr ""
+"Δωρεάν και ελαφριά χριστουγεννιάτικη διακόσμηση για καταστήματα WooCommerce "
+"από τη multisys."
+
+#: includes/class-settings.php:294
+msgid "Green festive hat"
+msgstr "Πράσινος γιορτινός σκούφος"
+
+#: includes/class-settings.php:37
+msgid "Happy New Year!"
+msgstr "Καλή Χρονιά!"
+
+#: includes/class-settings.php:425
+msgid "Hat size (% of logo width)"
+msgstr "Μέγεθος σκούφου (% του πλάτους λογοτύπου)"
+
+#: includes/class-settings.php:278
+msgid "Heavy"
+msgstr "Πυκνή"
+
+#: includes/class-settings.php:451
+msgid "Homepage only"
+msgstr "Μόνο στην αρχική σελίδα"
+
+#: includes/class-settings.php:426
+msgid "Horizontal offset (% of logo width)"
+msgstr "Οριζόντια μετατόπιση (% του πλάτους λογοτύπου)"
+
+#: includes/class-settings.php:288
+msgid "Ice blue"
+msgstr "Παγωμένο γαλάζιο"
+
+#: woocommerce-christmas-site-decorator.php:1 includes/class-settings.php:113
+#: includes/class-settings.php:114
+msgid "Jolly Hat – Christmas Store Decor"
+msgstr "Jolly Hat – Christmas Store Decor"
+
+#: includes/class-plugin.php:43
+msgid ""
+"Jolly Hat – Christmas Store Decor requires WooCommerce 6.0 or newer. "
+"Activate WooCommerce first, then activate this plugin."
+msgstr ""
+"Το Jolly Hat – Christmas Store Decor απαιτεί WooCommerce 6.0 ή νεότερο. "
+"Ενεργοποιήστε πρώτα το WooCommerce και μετά αυτό το πρόσθετο."
+
+#: includes/class-compatibility.php:44
+msgid ""
+"Jolly Hat – Christmas Store Decor requires WooCommerce 6.0 or newer. The "
+"plugin is currently inactive."
+msgstr ""
+"Το Jolly Hat – Christmas Store Decor απαιτεί WooCommerce 6.0 ή νεότερο. Το "
+"πρόσθετο είναι προσωρινά ανενεργό."
+
+#: includes/class-settings.php:276
+msgid "Light"
+msgstr "Αραιή"
+
+#: includes/class-settings.php:433
+msgid "Lights color"
+msgstr "Χρώμα φωτισμού"
+
+#: includes/class-settings.php:345 includes/class-settings.php:345
+msgid "Live preview"
+msgstr "Ζωντανή προεπισκόπηση"
+
+#: includes/class-settings.php:370
+msgid "Logo decoration"
+msgstr "Διακόσμηση λογοτύπου"
+
+#: includes/class-settings.php:424
+msgid "Logo hat style"
+msgstr "Στυλ διακόσμησης λογοτύπου"
+
+#: includes/class-settings.php:394
+msgid "Logo live preview"
+msgstr "Ζωντανή προεπισκόπηση λογοτύπου"
+
+#: includes/class-settings.php:49
+msgid "Merry Christmas!"
+msgstr "Καλά Χριστούγεννα!"
+
+#: includes/class-settings.php:429
+msgid "Mirror decoration horizontally"
+msgstr "Οριζόντιος κατοπτρισμός διακόσμησης"
+
+#: includes/class-settings.php:287
+msgid "Multicolor"
+msgstr "Πολύχρωμα"
+
+#: includes/class-settings.php:71
+msgid "New Year Gold"
+msgstr "Πρωτοχρονιάτικο χρυσό"
+
+#: includes/class-settings.php:292
+msgid "None"
+msgstr "Κανένα"
+
+#: includes/class-settings.php:277 includes/class-settings.php:282
+msgid "Normal"
+msgstr "Κανονική"
+
+#: includes/class-settings.php:214
+msgid "One of the supplied dates was invalid and has been cleared."
+msgstr "Μία από τις ημερομηνίες δεν ήταν έγκυρη και διαγράφηκε."
+
+#: includes/class-plugin.php:44
+msgid "Plugin activation failed"
+msgstr "Η ενεργοποίηση του προσθέτου απέτυχε"
+
+#: includes/class-settings.php:66
+msgid "Premium Black & Gold"
+msgstr "Premium μαύρο και χρυσό"
+
+#: includes/class-settings.php:343
+msgid "Preview storefront"
+msgstr "Προεπισκόπηση καταστήματος"
+
+#: includes/class-settings.php:148 includes/class-settings.php:440
+msgid "Primary color"
+msgstr "Κύριο χρώμα"
+
+#: includes/class-settings.php:452
+msgid "Protect checkout flows"
+msgstr "Εξαίρεση καλαθιού, ολοκλήρωσης αγοράς και λογαριασμού"
+
+#: includes/class-settings.php:152 includes/class-settings.php:453
+msgid "Reduce animations"
+msgstr "Περιορισμός κίνησης"
+
+#: includes/class-settings.php:436
+msgid "Ribbon message"
+msgstr "Μήνυμα κορδέλας"
+
+#: includes/class-settings.php:437
+msgid "Ribbon text color"
+msgstr "Χρώμα κειμένου κορδέλας"
+
+#: includes/class-settings.php:293
+msgid "Santa hat"
+msgstr "Σκούφος Άγιου Βασίλη"
+
+#: includes/class-settings.php:366
+msgid "Seasonal effects"
+msgstr "Γιορτινά εφέ"
+
+#: includes/class-settings.php:149 includes/class-settings.php:441
+msgid "Secondary color"
+msgstr "Δευτερεύον χρώμα"
+
+#: includes/class-settings.php:144 includes/class-settings.php:447
+msgid "Show Christmas countdown"
+msgstr "Εμφάνιση αντίστροφης μέτρησης"
+
+#: includes/class-settings.php:142 includes/class-settings.php:442
+msgid "Show banner"
+msgstr "Εμφάνιση μηνύματος"
+
+#: includes/class-settings.php:147
+msgid "Show decorations only on the homepage"
+msgstr "Εμφάνιση διακόσμησης μόνο στην αρχική σελίδα"
+
+#: includes/class-settings.php:435
+msgid "Show festive ribbon"
+msgstr "Εμφάνιση γιορτινής κορδέλας"
+
+#: includes/class-settings.php:281
+msgid "Slow"
+msgstr "Αργή"
+
+#: includes/class-settings.php:431
+msgid "Snow density"
+msgstr "Πυκνότητα χιονιού"
+
+#: includes/class-settings.php:432
+msgid "Snow speed"
+msgstr "Ταχύτητα χιονόπτωσης"
+
+#: includes/class-settings.php:139 includes/class-settings.php:444
+msgid "Snowfall"
+msgstr "Χιονόπτωση"
+
+#: includes/class-settings.php:140 includes/class-settings.php:445
+msgid "Snowfall on product images"
+msgstr "Χιονόπτωση στις εικόνες προϊόντων"
+
+#: includes/class-settings.php:91
+msgid "Snowy Minimal"
+msgstr "Χιονισμένο μίνιμαλ"
+
+#: includes/class-settings.php:150 includes/class-settings.php:449
+msgid "Start date"
+msgstr "Ημερομηνία έναρξης"
+
+#: includes/class-settings.php:134
+msgid "Storefront decorations"
+msgstr "Διακόσμηση καταστήματος"
+
+#: includes/class-settings.php:220
+msgid ""
+"The end date must be on or after the start date. The end date was cleared."
+msgstr ""
+"Η ημερομηνία λήξης πρέπει να είναι ίδια ή μεταγενέστερη της έναρξης. Η "
+"ημερομηνία λήξης διαγράφηκε."
+
+#: includes/class-settings.php:138 includes/class-settings.php:439
+msgid "Theme preset"
+msgstr "Θέμα εμφάνισης"
+
+#: includes/class-settings.php:434
+msgid "Twinkling lights"
+msgstr "Φωτάκια που αναβοσβήνουν"
+
+#: includes/class-settings.php:427
+msgid "Vertical offset (% of logo height)"
+msgstr "Κάθετη μετατόπιση (% του ύψους λογοτύπου)"
+
+#: includes/class-settings.php:286
+msgid "Warm white"
+msgstr "Θερμό λευκό"
+
+#: includes/class-settings.php:337
+msgid "WooCommerce seasonal design"
+msgstr "Εποχιακή διακόσμηση WooCommerce"
+
+#: includes/class-settings.php:345
+msgid "Your festive storefront"
+msgstr "Το γιορτινό σας κατάστημα"
+
+#: includes/class-assets.php:73
+msgid "d"
+msgstr "ημ."
+
+#: includes/class-assets.php:74
+msgid "h"
+msgstr "ώρ."
+
+#: includes/class-assets.php:75
+msgid "m"
+msgstr "λεπ."
+
+#: includes/class-settings.php:344
+msgid "multisys plugins"
+msgstr "Πρόσθετα multisys"
+
+#: includes/class-assets.php:76
+msgid "s"
+msgstr "δευτ."

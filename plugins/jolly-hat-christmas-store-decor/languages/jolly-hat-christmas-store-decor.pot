@@ -1,0 +1,352 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Jolly Hat – Christmas Store Decor 1.9.6\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: jolly-hat-christmas-store-decor\n"
+
+#: includes/class-settings.php:399
+msgid ""
+"Add a site logo in Appearance → Customize → Site Identity to preview this "
+"decoration."
+msgstr ""
+
+#: includes/class-settings.php:362
+msgid "Appearance"
+msgstr ""
+
+#: includes/class-settings.php:143 includes/class-settings.php:443
+msgid "Banner text"
+msgstr ""
+
+#: includes/class-settings.php:345
+msgid "Changes appear here before saving."
+msgstr ""
+
+#: includes/class-settings.php:395
+msgid "Changes are visible to visitors only after saving."
+msgstr ""
+
+#: includes/class-settings.php:141 includes/class-settings.php:446
+msgid "Christmas lights"
+msgstr ""
+
+#: includes/class-settings.php:81
+msgid "Classic Christmas"
+msgstr ""
+
+#: includes/class-settings.php:145 includes/class-settings.php:448
+msgid "Countdown target date"
+msgstr ""
+
+#: includes/class-settings.php:339
+msgid ""
+"Create a polished Christmas storefront in minutes, with performance and "
+"accessibility controls built in."
+msgstr ""
+
+#: includes/class-settings.php:391
+msgid "Current site logo"
+msgstr ""
+
+#: includes/class-settings.php:96
+msgid "Custom colors"
+msgstr ""
+
+#: woocommerce-christmas-site-decorator.php:28
+#: woocommerce-christmas-site-decorator.php:36
+msgid ""
+"Deactivate the previous Christmas Glow or Christmas Site Decorator plugin "
+"before activating Jolly Hat – Christmas Store Decor. Your settings will be "
+"preserved."
+msgstr ""
+
+#: includes/class-settings.php:430
+msgid "Decoration angle (degrees)"
+msgstr ""
+
+#: includes/class-settings.php:428
+msgid "Decoration opacity (%)"
+msgstr ""
+
+#: includes/class-settings.php:374
+msgid "Display rules"
+msgstr ""
+
+#: includes/class-settings.php:86
+msgid "Elegant Gold"
+msgstr ""
+
+#: includes/class-settings.php:137 includes/class-settings.php:438
+msgid "Enable decorations"
+msgstr ""
+
+#: includes/class-settings.php:270
+msgid "Enabled"
+msgstr ""
+
+#: includes/class-settings.php:151 includes/class-settings.php:450
+msgid "End date"
+msgstr ""
+
+#: includes/class-settings.php:146
+msgid "Exclude cart, checkout and My Account"
+msgstr ""
+
+#: includes/class-settings.php:283
+msgid "Fast"
+msgstr ""
+
+#: includes/class-settings.php:76
+msgid "Festive Berry"
+msgstr ""
+
+#: includes/class-settings.php:295
+msgid "Festive wreath frame"
+msgstr ""
+
+#: woocommerce-christmas-site-decorator.php:1
+msgid ""
+"Free, secure and lightweight Christmas decorations for WooCommerce "
+"storefronts by multisys."
+msgstr ""
+
+#: includes/class-settings.php:294
+msgid "Green festive hat"
+msgstr ""
+
+#: includes/class-settings.php:37
+msgid "Happy New Year!"
+msgstr ""
+
+#: includes/class-settings.php:425
+msgid "Hat size (% of logo width)"
+msgstr ""
+
+#: includes/class-settings.php:278
+msgid "Heavy"
+msgstr ""
+
+#: includes/class-settings.php:451
+msgid "Homepage only"
+msgstr ""
+
+#: includes/class-settings.php:426
+msgid "Horizontal offset (% of logo width)"
+msgstr ""
+
+#: includes/class-settings.php:288
+msgid "Ice blue"
+msgstr ""
+
+#: woocommerce-christmas-site-decorator.php:1 includes/class-settings.php:113
+#: includes/class-settings.php:114
+msgid "Jolly Hat – Christmas Store Decor"
+msgstr ""
+
+#: includes/class-plugin.php:43
+msgid ""
+"Jolly Hat – Christmas Store Decor requires WooCommerce 6.0 or newer. "
+"Activate WooCommerce first, then activate this plugin."
+msgstr ""
+
+#: includes/class-compatibility.php:44
+msgid ""
+"Jolly Hat – Christmas Store Decor requires WooCommerce 6.0 or newer. The "
+"plugin is currently inactive."
+msgstr ""
+
+#: includes/class-settings.php:276
+msgid "Light"
+msgstr ""
+
+#: includes/class-settings.php:433
+msgid "Lights color"
+msgstr ""
+
+#: includes/class-settings.php:345 includes/class-settings.php:345
+msgid "Live preview"
+msgstr ""
+
+#: includes/class-settings.php:370
+msgid "Logo decoration"
+msgstr ""
+
+#: includes/class-settings.php:424
+msgid "Logo hat style"
+msgstr ""
+
+#: includes/class-settings.php:394
+msgid "Logo live preview"
+msgstr ""
+
+#: includes/class-settings.php:49
+msgid "Merry Christmas!"
+msgstr ""
+
+#: includes/class-settings.php:429
+msgid "Mirror decoration horizontally"
+msgstr ""
+
+#: includes/class-settings.php:287
+msgid "Multicolor"
+msgstr ""
+
+#: includes/class-settings.php:71
+msgid "New Year Gold"
+msgstr ""
+
+#: includes/class-settings.php:292
+msgid "None"
+msgstr ""
+
+#: includes/class-settings.php:277 includes/class-settings.php:282
+msgid "Normal"
+msgstr ""
+
+#: includes/class-settings.php:214
+msgid "One of the supplied dates was invalid and has been cleared."
+msgstr ""
+
+#: includes/class-plugin.php:44
+msgid "Plugin activation failed"
+msgstr ""
+
+#: includes/class-settings.php:66
+msgid "Premium Black & Gold"
+msgstr ""
+
+#: includes/class-settings.php:343
+msgid "Preview storefront"
+msgstr ""
+
+#: includes/class-settings.php:148 includes/class-settings.php:440
+msgid "Primary color"
+msgstr ""
+
+#: includes/class-settings.php:452
+msgid "Protect checkout flows"
+msgstr ""
+
+#: includes/class-settings.php:152 includes/class-settings.php:453
+msgid "Reduce animations"
+msgstr ""
+
+#: includes/class-settings.php:436
+msgid "Ribbon message"
+msgstr ""
+
+#: includes/class-settings.php:437
+msgid "Ribbon text color"
+msgstr ""
+
+#: includes/class-settings.php:293
+msgid "Santa hat"
+msgstr ""
+
+#: includes/class-settings.php:366
+msgid "Seasonal effects"
+msgstr ""
+
+#: includes/class-settings.php:149 includes/class-settings.php:441
+msgid "Secondary color"
+msgstr ""
+
+#: includes/class-settings.php:144 includes/class-settings.php:447
+msgid "Show Christmas countdown"
+msgstr ""
+
+#: includes/class-settings.php:142 includes/class-settings.php:442
+msgid "Show banner"
+msgstr ""
+
+#: includes/class-settings.php:147
+msgid "Show decorations only on the homepage"
+msgstr ""
+
+#: includes/class-settings.php:435
+msgid "Show festive ribbon"
+msgstr ""
+
+#: includes/class-settings.php:281
+msgid "Slow"
+msgstr ""
+
+#: includes/class-settings.php:431
+msgid "Snow density"
+msgstr ""
+
+#: includes/class-settings.php:432
+msgid "Snow speed"
+msgstr ""
+
+#: includes/class-settings.php:139 includes/class-settings.php:444
+msgid "Snowfall"
+msgstr ""
+
+#: includes/class-settings.php:140 includes/class-settings.php:445
+msgid "Snowfall on product images"
+msgstr ""
+
+#: includes/class-settings.php:91
+msgid "Snowy Minimal"
+msgstr ""
+
+#: includes/class-settings.php:150 includes/class-settings.php:449
+msgid "Start date"
+msgstr ""
+
+#: includes/class-settings.php:134
+msgid "Storefront decorations"
+msgstr ""
+
+#: includes/class-settings.php:220
+msgid ""
+"The end date must be on or after the start date. The end date was cleared."
+msgstr ""
+
+#: includes/class-settings.php:138 includes/class-settings.php:439
+msgid "Theme preset"
+msgstr ""
+
+#: includes/class-settings.php:434
+msgid "Twinkling lights"
+msgstr ""
+
+#: includes/class-settings.php:427
+msgid "Vertical offset (% of logo height)"
+msgstr ""
+
+#: includes/class-settings.php:286
+msgid "Warm white"
+msgstr ""
+
+#: includes/class-settings.php:337
+msgid "WooCommerce seasonal design"
+msgstr ""
+
+#: includes/class-settings.php:345
+msgid "Your festive storefront"
+msgstr ""
+
+#: includes/class-assets.php:73
+msgid "d"
+msgstr ""
+
+#: includes/class-assets.php:74
+msgid "h"
+msgstr ""
+
+#: includes/class-assets.php:75
+msgid "m"
+msgstr ""
+
+#: includes/class-settings.php:344
+msgid "multisys plugins"
+msgstr ""
+
+#: includes/class-assets.php:76
+msgid "s"
+msgstr ""
