@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Jolly Hat – Christmas Store Decor 1.9.6\n"
+"Project-Id-Version: Jolly Hat – Christmas Store Decor 1.9.7\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"

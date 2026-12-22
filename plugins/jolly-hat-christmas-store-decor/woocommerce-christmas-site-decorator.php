@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Jolly Hat – Christmas Store Decor
  * Description: Free, secure and lightweight Christmas decorations for WooCommerce storefronts by multisys.
- * Version: 1.9.6
+ * Version: 1.9.7
  * Requires at least: 5.8
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
@@ -40,7 +40,7 @@ if ( array_intersect( array_diff( array( 'christmas-site-decorator/woocommerce-c
 	return;
 }
 
-define( 'JOLLYHAT_VERSION', '1.9.6' );
+define( 'JOLLYHAT_VERSION', '1.9.7' );
 define( 'JOLLYHAT_FILE', __FILE__ );
 define( 'JOLLYHAT_PATH', plugin_dir_path( __FILE__ ) );
 define( 'JOLLYHAT_URL', plugin_dir_url( __FILE__ ) );

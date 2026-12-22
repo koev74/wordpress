@@ -5,7 +5,7 @@ Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.9.6
+Stable tag: 1.9.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -60,7 +60,7 @@ For assistance, contact multisys at info@multisys.gr. Please report suspected se
 
 == Changelog ==
 
-= Unreleased =
+= 1.9.7 =
 * Fix: logo hat not displayed on themes with non-standard logo markup (Kadence, Astra and others); new optional logo selector setting.
 
 = 1.9.6 =
