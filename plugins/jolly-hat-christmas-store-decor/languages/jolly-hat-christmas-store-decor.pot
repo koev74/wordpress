@@ -7,6 +7,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Domain: jolly-hat-christmas-store-decor\n"
 
+msgid "Logo CSS selector"
+msgstr ""
+
+msgid "If the logo is not detected on the storefront, enter a CSS selector for your logo image."
+msgstr ""
+
 #: includes/class-settings.php:399
 msgid ""
 "Add a site logo in Appearance → Customize → Site Identity to preview this "

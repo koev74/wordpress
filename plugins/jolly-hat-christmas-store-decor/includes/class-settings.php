@@ -37,6 +37,7 @@ final class Settings {
 			'ribbon_text'           => __( 'Happy New Year!', 'jolly-hat-christmas-store-decor' ),
 			'ribbon_text_color'     => '#ffffff',
 			'logo_hat'              => 'none',
+			'logo_selector'         => '',
 			'logo_hat_size'         => 40,
 			'logo_hat_x'            => 0,
 			'logo_hat_y'            => 0,
@@ -180,6 +181,7 @@ final class Settings {
 		$output['ribbon_text_color'] = self::sanitize_color( isset( $input['ribbon_text_color'] ) ? $input['ribbon_text_color'] : '', $defaults['ribbon_text_color'] );
 		$hat                         = isset( $input['logo_hat'] ) && is_scalar( $input['logo_hat'] ) ? sanitize_key( $input['logo_hat'] ) : 'none';
 		$output['logo_hat']          = in_array( $hat, array( 'none', 'santa', 'green', 'grinch' ), true ) ? $hat : 'none';
+		$output['logo_selector']     = isset( $input['logo_selector'] ) && is_scalar( $input['logo_selector'] ) ? sanitize_text_field( $input['logo_selector'] ) : '';
 		foreach ( array(
 			'logo_hat_size'     => array( 15, 100 ),
 			'logo_hat_x'        => array( -100, 100 ),
@@ -323,6 +325,9 @@ final class Settings {
 			$type = 'color';
 		}
 		printf( '<input class="regular-text" type="%1$s" name="%2$s[%3$s]" value="%4$s" />', esc_attr( $type ), esc_attr( JOLLYHAT_OPTION_KEY ), esc_attr( $key ), esc_attr( $value ) );
+		if ( 'logo_selector' === $key ) {
+			printf( '<p class="description">%s</p>', esc_html__( 'If the logo is not detected on the storefront, enter a CSS selector for your logo image.', 'jolly-hat-christmas-store-decor' ) );
+		}
 	}
 
 	/** Render the WooCommerce settings page. */
@@ -368,7 +373,7 @@ final class Settings {
 			),
 			'csd_logo'       => array(
 				'title'  => __( 'Logo decoration', 'jolly-hat-christmas-store-decor' ),
-				'fields' => array( 'logo_hat', 'logo_hat_size', 'logo_hat_x', 'logo_hat_y', 'logo_hat_opacity', 'logo_hat_mirror', 'logo_hat_rotation' ),
+				'fields' => array( 'logo_hat', 'logo_selector', 'logo_hat_size', 'logo_hat_x', 'logo_hat_y', 'logo_hat_opacity', 'logo_hat_mirror', 'logo_hat_rotation' ),
 			),
 			'csd_display'    => array(
 				'title'  => __( 'Display rules', 'jolly-hat-christmas-store-decor' ),
@@ -422,6 +427,7 @@ final class Settings {
 	private static function field_label( $key ) {
 		$labels = array(
 			'logo_hat'              => __( 'Logo hat style', 'jolly-hat-christmas-store-decor' ),
+			'logo_selector'         => __( 'Logo CSS selector', 'jolly-hat-christmas-store-decor' ),
 			'logo_hat_size'         => __( 'Hat size (% of logo width)', 'jolly-hat-christmas-store-decor' ),
 			'logo_hat_x'            => __( 'Horizontal offset (% of logo width)', 'jolly-hat-christmas-store-decor' ),
 			'logo_hat_y'            => __( 'Vertical offset (% of logo height)', 'jolly-hat-christmas-store-decor' ),

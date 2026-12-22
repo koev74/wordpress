@@ -94,7 +94,29 @@
 
     function initLogoHat() {
         if (config.logoHat !== 'santa' && config.logoHat !== 'green' && config.logoHat !== 'grinch') { return; }
-        var image = document.querySelector('.custom-logo-link img.custom-logo');
+        var selectors = [
+            '.custom-logo-link img.custom-logo',
+            'a.brand img.custom-logo',
+            '.site-branding img.custom-logo',
+            '.site-logo img.custom-logo',
+            'header img.custom-logo',
+            'header .site-logo img'
+        ];
+        if (typeof config.logoSelector === 'string' && config.logoSelector.trim()) {
+            selectors.unshift(config.logoSelector.trim());
+        }
+        var image = null;
+        for (var index = 0; index < selectors.length; index += 1) {
+            try {
+                var candidate = document.querySelector(selectors[index]);
+                if (candidate && candidate.tagName && candidate.tagName.toLowerCase() === 'img' && candidate.parentElement) {
+                    image = candidate;
+                    break;
+                }
+            } catch (error) {
+                // An invalid custom selector must not prevent the built-in fallbacks.
+            }
+        }
         if (!image || !image.parentElement) { return; }
         var host = image.parentElement;
         host.classList.add('csd-logo-hat-host');

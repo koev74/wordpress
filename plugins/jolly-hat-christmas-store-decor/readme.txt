@@ -60,6 +60,9 @@ For assistance, contact multisys at info@multisys.gr. Please report suspected se
 
 == Changelog ==
 
+= Unreleased =
+* Fix: logo hat not displayed on themes with non-standard logo markup (Kadence, Astra and others); new optional logo selector setting.
+
 = 1.9.6 =
 * Renamed the plugin to Jolly Hat – Christmas Store Decor and aligned the translation domain and package slug.
 * Preserved previous settings during the transition and tested with WordPress 7.2.

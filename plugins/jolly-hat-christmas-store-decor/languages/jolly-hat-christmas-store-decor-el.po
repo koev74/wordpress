@@ -9,6 +9,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: jolly-hat-christmas-store-decor\n"
 
+msgid "Logo CSS selector"
+msgstr "Επιλογέας CSS λογοτύπου"
+
+msgid "If the logo is not detected on the storefront, enter a CSS selector for your logo image."
+msgstr "Αν το λογότυπο δεν εντοπίζεται στο κατάστημα, εισαγάγετε έναν επιλογέα CSS για την εικόνα του λογοτύπου."
+
 #: includes/class-settings.php:399
 msgid ""
 "Add a site logo in Appearance → Customize → Site Identity to preview this "

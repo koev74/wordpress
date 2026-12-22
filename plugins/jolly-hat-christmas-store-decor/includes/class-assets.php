@@ -61,6 +61,7 @@ final class Assets {
 					'snowSpeed'       => $settings['snow_speed'],
 					'productSnowfall' => ! empty( $settings['product_snowfall'] ),
 					'logoHat'         => in_array( $settings['logo_hat'], array( 'santa', 'green', 'grinch' ), true ) ? $settings['logo_hat'] : 'none',
+					'logoSelector'    => sanitize_text_field( $settings['logo_selector'] ),
 					'logoHatSize'     => max( 15, min( 100, (int) $settings['logo_hat_size'] ) ),
 					'logoHatX'        => max( -100, min( 100, (int) $settings['logo_hat_x'] ) ),
 					'logoHatY'        => max( -100, min( 100, (int) $settings['logo_hat_y'] ) ),
